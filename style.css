@@ -214,9 +214,9 @@ img {
 }
 
 .blghd h2 {
-    font-size: 2rem;
-    font-weight: 600;
-    color: var(--text);
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--text-light);
     text-align: left;
 }
 
@@ -657,4 +657,26 @@ ul.cv-desc li {
     .cv-org, .cv-role { break-after: avoid; }
     .cv-skills-cat, ul.cv-desc li { break-inside: avoid; }
     a { color: inherit; }
+}
+
+
+/* === Lately (index page) === */
+
+#lately {
+    padding: 40px 0 0;
+}
+
+.lately-cap {
+    font-size: 1.4rem;
+    color: #777;
+    margin: -12px 0 14px;
+    text-align: left;
+}
+
+.lately-vid {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--border);
+    border-radius: 10px;
 }
